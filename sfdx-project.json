@@ -1,10 +1,17 @@
 {
   "packageDirectories" : [ {
     "path" : "force-app",
-    "default" : true
+    "default" : true,
+    "package" : "ten-package",
+    "scopeProfiles" : "false",
+    "versionName" : "ver 0.1",
+    "versionNumber" : "0.1.0.NEXT"
   } ],
   "namespace" : "",
   "sfdcLoginUrl" : "https://login.salesforce.com",
   "sourceApiVersion" : "67.0",
+  "packageAliases" : {
+    "ten-package" : "0HodM0000006mgHSAQ"
+  },
   "name" : "harisecond"
 }
