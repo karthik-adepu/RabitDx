@@ -1,20 +1,29 @@
 {
   "packageDirectories" : [ {
     "path" : "force-app",
-    "default" : true
+    "default" : false
   }, {
     "path" : "rabit-pkg",
     "default" : false,
     "package" : "RabitTestPkg",
     "versionName" : "ver 0.1",
     "versionNumber" : "0.1.0.NEXT"
+  }, {
+    "path" : "main-penfed",
+    "default" : true,
+    "package" : "main-penfed",
+    "scopeProfiles" : "false",
+    "versionName" : "main-penfed",
+    "versionNumber" : "1.0.0.0"
   } ],
   "namespace" : "",
   "sfdcLoginUrl" : "https://login.salesforce.com",
   "sourceApiVersion" : "67.0",
   "packageAliases" : {
     "RabitTestPkg" : "0HodL0000007OqPSAU",
-    "RabitTestPkg@0.1.0-1" : "04tdL000000rQvdQAE"
+    "RabitTestPkg@0.1.0-1" : "04tdL000000rQvdQAE",
+    "main-penfed" : "0HodL0000007c0XSAQ",
+    "main-penfed@1.0.0.0" : "04tdL000000st7ZQAQ"
   },
   "name" : "src"
 }
