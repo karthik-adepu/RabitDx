@@ -1,24 +1,20 @@
 {
-  "packageDirectories": [
-    {
-      "path": "force-app",
-      "default": true
-    },
-    {
-      "versionName": "ver 0.1",
-      "versionNumber": "0.1.0.NEXT",
-      "path": "rabit-pkg",
-      "default": false,
-      "package": "RabitTestPkg",
-      "versionDescription": ""
-    }
-  ],
-  "namespace": "",
-  "sfdcLoginUrl": "https://login.salesforce.com",
-  "sourceApiVersion": "67.0",
-  "name": "src",
-  "packageAliases": {
-    "RabitTestPkg": "0HodL0000007OqPSAU",
-    "RabitTestPkg@0.1.0-1": "04tdL000000rQvdQAE"
-  }
+  "packageDirectories" : [ {
+    "path" : "force-app",
+    "default" : true
+  }, {
+    "path" : "rabit-pkg",
+    "default" : false,
+    "package" : "RabitTestPkg",
+    "versionName" : "ver 0.1",
+    "versionNumber" : "0.1.0.NEXT"
+  } ],
+  "namespace" : "",
+  "sfdcLoginUrl" : "https://login.salesforce.com",
+  "sourceApiVersion" : "67.0",
+  "packageAliases" : {
+    "RabitTestPkg" : "0HodL0000007OqPSAU",
+    "RabitTestPkg@0.1.0-1" : "04tdL000000rQvdQAE"
+  },
+  "name" : "src"
 }
